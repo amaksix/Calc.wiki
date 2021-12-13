@@ -1,4 +1,5 @@
 This was a calculator developed on the C# by specific task:
+
 Implement * two modes of operation of the "Calculator":
 
 1) User input in the console of simple operations (without brackets). Execution of the calculation with the observance of the priority of operations * / + -
